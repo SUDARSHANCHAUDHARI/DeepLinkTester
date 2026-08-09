@@ -13,6 +13,15 @@
 
 Fires a deep link / universal link into a running iOS simulator or a connected Android device to test navigation. Auto-detects platform from the flag. Stdlib only.
 
+## Installation
+
+Clone the private repository, then run the documented commands from its root. Install any dependencies listed under Requirements.
+
+```bash
+git clone https://github.com/SUDARSHANCHAUDHARI/DeepLinkTester.git
+cd DeepLinkTester
+```
+
 ## Usage
 
 ```bash
@@ -24,6 +33,10 @@ python3 deeplink_tester.py --about
 ## Requirements
 
 - Python 3 (standard library only — no dependencies)
+
+## Tools catalog
+
+Part of the private [SudarshanTechLabs Tools Catalog](https://github.com/SUDARSHANCHAUDHARI/ToolsCatalog), which tracks related utilities and portfolio readiness.
 
 ## About
 
