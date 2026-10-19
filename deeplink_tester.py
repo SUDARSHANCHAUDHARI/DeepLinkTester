@@ -11,6 +11,7 @@ Usage:
   python3 deeplink_tester.py --about
 """
 import sys
+import shlex
 import argparse
 import subprocess
 
@@ -31,10 +32,12 @@ def main():
         r = subprocess.run(["xcrun", "simctl", "openurl", "booted", a.url],
                            capture_output=True, text=True)
     else:
+        # adb shell joins its args and re-parses them in the device shell, so quote
+        # anything user-supplied (&, ;, #, $, spaces in the URL would split it).
         cmd = ["adb", "shell", "am", "start", "-W", "-a", "android.intent.action.VIEW",
-               "-d", a.url]
+               "-d", shlex.quote(a.url)]
         if a.pkg:
-            cmd += [a.pkg]
+            cmd += [shlex.quote(a.pkg)]
         r = subprocess.run(cmd, capture_output=True, text=True)
     if r.returncode == 0:
         print(f"  ✓ fired: {a.url}")
