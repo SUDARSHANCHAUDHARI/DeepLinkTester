@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-deeplink_tester.py — DeepLinkTester (SudarshanTechLabs)   [UNVERIFIED — test on your Mac]
+deeplink_tester.py — DeepLinkTester (SudarshanTechLabs)
 
 Fires a deep link / universal link into a running iOS simulator or a connected Android
 device to test navigation. Platform is the first argument. Stdlib only.
@@ -19,7 +19,7 @@ import subprocess
 PKG_RE = re.compile(r"^[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z][A-Za-z0-9_]*)+$")
 
 ABOUT = ("\n  DeepLinkTester v1.0\n  Author:  Sudarshan Chaudhari\n  Company: SudarshanTechLabs\n"
-         "  © 2026 SudarshanTechLabs. All rights reserved.\n  sunny.sudarshan@gmail.com\n")
+         "  © 2026 SudarshanTechLabs. MIT License.\n  sunny.sudarshan@gmail.com\n")
 
 
 def main():
